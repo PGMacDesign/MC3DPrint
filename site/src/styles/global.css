@@ -138,6 +138,8 @@ kbd {
 .btn-primary:hover { background: var(--filament-hi); }
 .btn-ghost { background: transparent; border-color: var(--line); color: var(--ink); }
 .btn-ghost:hover { border-color: var(--filament); color: var(--filament-hi); }
+.btn-curseforge { background: #f16436; color: #1a1205; }
+.btn-curseforge:hover { background: #f47c55; }
 
 /* ---- cards ---- */
 .card {
